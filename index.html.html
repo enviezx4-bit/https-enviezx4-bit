@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Práctica de CSS para principiantes</title>
+
+  <!--
+  ============================================================
+  PRÁCTICA DE CSS PARA PRINCIPIANTES: "Mi página de presentación"
+  ============================================================
+
+  OBJETIVO
+  Dar estilo a una página web usando las propiedades básicas de CSS:
+  color, texto, caja (box model), enlaces, listas, botones y Flexbox.
+
+  INSTRUCCIONES
+  1. Guarda este archivo y ábrelo en tu editor (VS Code, Notepad++, etc.).
+  2. NO modifiques el HTML de la sección <body>, solo el CSS dentro de <style>.
+  3. Resuelve los ejercicios en orden. Cada uno tiene su comentario con lo que se pide.
+  4. Después de cada ejercicio, guarda y actualiza el navegador (F5) para ver el cambio.
+  5. Cambia los datos de ejemplo del HTML por los tuyos al terminar (nombre, descripción, etc.).
+
+  SUGERENCIAS
+  - Los colores se pueden escribir como nombre (tomato), hexadecimal (#ff6347) o rgb(255, 99, 71).
+  - Si algo no funciona, revisa que cada línea termine en punto y coma ( ; ).
+  - Usa las herramientas del navegador (clic derecho > Inspeccionar) para ver qué estilos se aplican.
+  -->
+
+  <style>
+    /* ------------------------------------------------------------
+       EJERCICIO 1: Estilos generales (selector: body)
+       Pide:
+         a) font-family: elige una fuente, por ejemplo Arial, sans-serif
+         b) background-color: un color de fondo suave (claro)
+         c) color: un color oscuro para el texto
+         d) margin: 0
+    ------------------------------------------------------------ */
+    body {
+	font-family: Arial, sans-serif;
+         background-color: #000000;
+         color: white;
+         margin: 0;
+        
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 2: Encabezado (selector: header)
+       Pide:
+         a) background-color: un color fuerte (será el color principal)
+         b) color: blanco, para que el texto se lea
+         c) padding: 30px
+         d) text-align: center
+    ---------------- */
+    header {
+    background-color: #FFA500;
+    color: black;
+    padding: 30px;
+    text-align: center;
+
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 3: Títulos (selectores: h1 y h2)
+       Pide:
+         a) h1: font-size de 40px y margin-bottom de 10px
+         b) h2: font-size de 24px y un color que combine con tu encabezado
+         c) Escribe en h1 y h2 la propiedad: margin-top: 0
+    ------------------------------------------------------------ */
+    h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    margin-top: 0;
+    }
+    h2 {
+    font-size: 24px;
+    color: orange;
+    margin-top: 0;
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 4: Menú de enlaces (selectores: nav y nav a)
+       Pide:
+         a) nav: text-align: center y padding: 15px
+         b) nav a: quita el subrayado (text-decoration: none),
+            dale un color, un margin horizontal (0 12px) y fext-decoration: none
+         c) nav a:hover: cambia el color o agrega un subrayado
+            (el hover es el estilo cuando pasas el mouse encima)
+    ------------------------------------------------------------ */
+    nav {
+    text-align: center;
+    padding: 15px;
+    }
+
+    nav a {
+    text-decoration: 12xp;
+    color: orange;
+    fext-decoration: none;
+    }
+
+    nav a:hover {
+    color: orange;
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 5: Modelo de caja (selector: .tarjeta)
+       Pide:
+         a) background-color: white
+         b) border: 2px solid con un color de tu elección
+         c) border-radius: 12px
+         d) padding: 20px
+         e) margin: 20px auto  (el "auto" centra la tarjeta)
+         f) max-width: 500px
+    ------------------------------------------------------------ */
+    .tarjeta {
+     background-color: black;
+     border: 2px solid orange;
+     border-radius: 12px;
+     padding: 20px;
+     margin: 10px auto;
+     max-width: 500px;
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 6: Imagen de perfil (selector: .foto)
+       Pide:
+         a) width: 120px y height: 120px
+         eborder-radius: 50%  (la vuelve un círculo)
+         c) display: block y margin: 0 auto 15px  (la centra)
+         d) border: 4px solid con el color principal
+    ------------------------------------------------------------ */
+    .foto {
+     width: 120px;
+     height: 120px;
+     border-radius: 50%;
+     display: block;
+     margin: 0 auto 15px;
+    border: 4px solid;
+    }
+	.fotogal{
+width: 100px;
+     height: 100px;
+}
+
+    /* ------------------------------------------------------------
+       EJERCICIO 7: Lista de habilidades (selectores: .habilidades y .habilidades li)
+       Pide:
+         a) .habilidades: list-style: none y padding: 0
+         b) .habilidades li: background-color de un tono claro,
+            padding: 8px 12px, margin-bottom: 6px y border-radius: 6px
+    ------------------------------------------------------------ */
+    .habilidades {
+    list-style: none;
+    padding: 0;
+    }
+
+    .habilidades li {
+    background-color: white orange;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 8: Botón (selector: .boton)
+       Pide:
+         a) background-color con el color principal y color: white
+         b) padding: 10px 20px
+         c) border: none y border-radius: 8px
+         d) font-size: 16px y cursor: pointer
+         e) .boton:hover con un color de fondo un poco distinto
+    ------------------------------------------------------------ */
+    .boton {
+    background-color: black;
+    color:orange;  
+    padding: 10px 20px;
+    border:none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    }
+
+    .boton:hover {
+     color: black orange;
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 9: Galería con Flexbox (selectores: .galeria y .galeria div)
+       Pide:
+         a) .galeria: display: flex, gap: 15px, justify-content: center
+            y flex-wrap: wrap
+         b) .galeria div: width: 100px, height: 100px, border-radius: 10px,
+            y un background-color distinto de cada color
+            (usa .caja1, .caja2 y .caja3 para darles colores diferentes)
+    ------------------------------------------------------------ */
+    .galeria {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    }
+
+    .galeria div {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    background-color: orange;
+    }
+
+    .caja1 {
+    background-color: orange;
+    }
+
+    .caja2 {
+    background-color: orange;
+    }
+
+    .caja3 {
+    background-color: grey;
+    }
+
+    /* ------------------------------------------------------------
+       EJERCICIO 10: Pie de página (selector: footer)
+       Pide:
+         a) text-align: center
+         b) padding: 20px
+         c) font-size: 14px
+         d) border-top: 3px solid con el color principal
+    ------------------------------------------------------------ */
+    footer {
+text-align: center;
+padding: 20px;
+font-size: 14px;
+border-top: 3px solid;
+    }
+
+    /* ------------------------------------------------------------
+       RETO EXTRA (opcional): Diseño adaptable
+       Cuando la pantalla mida 600px o menos, haz que:
+         a) h1 tenga font-size: 28px
+         b) .tarjeta tenga margin: 10px
+       Escribe tus reglas dentro de las llaves del @media.
+    ------------------------------------------------------------ */
+    @media (max-width: 600px) {
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Hola, soy ENVI-EZ</h1>
+    <p>Estudiante de bachillerato y futuro desarrollador web</p>
+  </header>
+
+  <nav>
+    <a href="#perfil">Perfil</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <section class="tarjeta" id="perfil">
+      <img class="foto" src="fto1.jfif" alt="Foto de perfil">
+      <h2>Sobre mí</h2>
+      <p>
+        Me gusta la tecnología, los videojuegos las manualidades, y extrañar a Miriam Yarimet Avalos Cierra.
+        Esta página es mi primera práctica de CSS.
+      </p>
+
+      <h2>Mis habilidades</h2>
+      <ul class="habilidades">
+        <li>HTML básico</li>
+        <li>Trabajo en equipo</li>
+        <li>Uso de procesador de textos y hojas de cálculo</li>
+      </ul>
+
+      <button class="boton">Contáctame</button>
+    <ul class ="contactos"
+    <li>
+
+    <a href= "https://www.instagram.com/envi_ez1603/?__pwa=1"
+    target="_blank"
+    style="color: orange;">
+    Instragram
+    </a>
+    </Li>
+
+    <li>
+    <a href = "https://www.tiktok.com/@envi_ezx"
+    target="_blank"
+    style="color: orange;">
+    tiktok
+    </a>
+    </li>
+ 
+    <li>
+    <a href = https:"//discord.gg/7sNWuTvU8"
+    target="_blank"
+    style="color: orange;"> 
+    server de discord
+    </a>
+    </li>
+    </ul>
+    </section>
+    
+
+    <section class="tarjeta" id="galeria">
+      <h2>Mi galería</h2>
+      <div class="galeria">
+        <div class="caja1"><img src = "fto2.jfif" alt ="galeria1" class = "fotogal" ></div>
+        <div class="caja2"><img src = "fto3.jfif" alt ="galeria2" class = "fotogal" ></div>
+        <div class="caja3"><img src = "fto4.jfif" alt ="galeria3" class = "fotogal" ></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <p>Práctica de CSS &copy; 2026 | Hecha por:ENVI-EZ</p>
+  </footer>
+
+  <!--
+  ============================================================
+  LISTA DE COTEJO (para autoevaluación)
+  ============================================================
+  [ ] El cuerpo de la página tiene fuente, color de fondo y color de texto (Ej. 1)
+  [ ] El encabezado se ve con fondo de color y texto centrado (Ej. 2)
+  [ ] Los títulos tienen tamaño y color definidos (Ej. 3)
+  [ ] Los enlaces del menú no tienen subrayado y cambian al pasar el mouse (Ej. 4)
+  [ ] Las tarjetas tienen borde, esquinas redondeadas y están centradas (Ej. 5)
+  [ ] La foto es un círculo centrado (Ej. 6)
+  [ ] La lista no tiene viñetas y cada elemento tiene su propio fondo (Ej. 7)
+  [ ] El botón tiene color, esquinas redondeadas y efecto hover (Ej. 8)
+  [ ] Las tres cajas están en fila, con espacio entre ellas y de distinto color (Ej. 9)
+  [ ] El pie de página está centrado y tiene línea superior (Ej. 10)
+  [ ] Cambié los datos de ejemplo por los míos
+  [ ] (Extra) La página se adapta a pantallas pequeñas
+  -->
+
+</body>
+</html>
